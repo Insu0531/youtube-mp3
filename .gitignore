@@ -1,0 +1,10 @@
+# 빌드 산출물 (exe는 GitHub Releases에 올리세요)
+dist/
+build/
+*.spec
+__pycache__/
+*.pyc
+# 테스트로 받은 음원
+*.mp3
+*.m4a
+*.webm
